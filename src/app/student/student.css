@@ -1,0 +1,35 @@
+/* Center all buttons inside the container */
+.container {
+  text-align: center;
+  margin-top: 50px; /* already mt-5 but can adjust */
+}
+
+/* Style for ADD STUDENT button */
+.btn-primary {
+  padding: 10px 25px;
+  font-size: 16px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+/* Style for BACK TO DASHBOARD button */
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 8px;
+  background-color: #6c757d; /* gray button */
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #5a6268;
+}
+
+/* Optional: modal content spacing */
+.modal-body {
+  padding: 20px;
+}

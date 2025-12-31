@@ -1,4 +1,4 @@
-<table class="table table-bordered table-striped mt-3">
+<table class="table table-bordered table-striped mt-3 align-middle text-center">
   <thead class="table-dark">
     <tr>
       <th>Id</th>
@@ -11,31 +11,29 @@
     </tr>
   </thead>
   <tbody>
+    @if (data | async; as detail) {
+      @for (student of detail; track student.id) {
+        <tr>
+          <td>{{ student.id }}</td>
+          <td>{{ student.name }}</td>
+          <td>{{ student.phone }}</td>
+          <td>{{ student.email }}</td>
+          <td>{{ student.address }}</td>
+          <td>{{ student.gender }}</td>
+          <td>
+            <button class="btn btn-warning btn-sm action-btn"
+                    (click)="edit.emit(student)"
+                    data-bs-toggle="modal"
+                    data-bs-target="#studentModal">
+              Edit
+            </button>
 
-  @if (data | async; as detail) {
-
-    @for (student of detail; track student.id) {
-      <tr>
-        <td>{{ student.id }}</td>
-        <td>{{ student.name }}</td>
-        <td>{{ student.phone }}</td>
-        <td>{{ student.email }}</td>
-        <td>{{ student.address }}</td>
-        <td>{{ student.gender }}</td>
-        <td>
-          <button class="btnbtn-warning btn-sm"
-                  (click)="edit.emit(student)"
-                  data-bs-toggle="modal"
-                  data-bs-target="#studentModal">
-            Edit
-          </button>
-
-          <button class="btnbtn-danger btn-sm ms-2"
-                  (click)="remove.emit(student.id)">
-            Delete
-          </button>
-        </td>
-      </tr>
-    }}
+            <button class="btn btn-danger btn-sm action-btn ms-2"
+                    (click)="remove.emit(student.id)">
+              Delete
+            </button>
+          </td>
+        </tr>
+      }}
   </tbody>
 </table>

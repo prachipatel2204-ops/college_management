@@ -1,16 +1,13 @@
-<div class="card student-card">
-  <div class="card-body">
+<div class="card student-card p-3 shadow-sm text-center">
+  <div class="card-body d-flex justify-content-center gap-3">
 
-    <div class="student-row">
-      <a routerLink="/student" class="btn btn-primary">Student</a>
-      <!-- <span class="student-count">Count:{{ studentcount }}</span> -->
-    </div>
+    <a routerLink="/student" class="btn student-btn d-flex align-items-center justify-content-center">
+      Student
+    </a>
 
-    <div class="teacher-row">
-      <a routerLink="/teacher" class="btn btn-primary">Teacher</a>
-      <!-- <span class="teacher-count">Count:{{ teachercount }}</span> -->
-    </div>
+    <a routerLink="/teacher" class="btn teacher-btn d-flex align-items-center justify-content-center">
+      Teacher
+    </a>
 
   </div>
 </div>
-

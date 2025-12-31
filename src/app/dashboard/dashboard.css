@@ -1,0 +1,27 @@
+.square-btn {
+  width: 120px;
+  height: 120px;
+  border-radius: 0.5rem;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+/* College-themed colors */
+.student-btn {
+  background-color: #1E90FF; /* Dodger Blue for students */
+  color: white;
+}
+
+.teacher-btn {
+  background-color: #228B22; /* Forest Green for teachers */
+  color: white;
+}
+
+/* Optional: hover effect */
+.student-btn:hover {
+  background-color: #1C86EE;
+}
+
+.teacher-btn:hover {
+  background-color: #1E7A1E;
+}

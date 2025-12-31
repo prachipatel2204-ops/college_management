@@ -1,0 +1,60 @@
+/* Form container spacing */
+form {
+  max-width: 500px;  /* Optional: limit form width */
+  margin: 0 auto;    /* Center form horizontally */
+  padding: 20px;
+  background-color: #f8f9fa; /* Light gray background */
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Form labels */
+.form-label {
+  font-weight: 500;
+}
+
+/* Input fields */
+.form-control,
+.form-select {
+  padding: 10px;
+  font-size: 14px;
+  border-radius: 6px;
+  border: 1px solid #ced4da;
+  transition: 0.3s;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #0d6efd; /* Bootstrap primary color */
+  box-shadow: 0 0 5px rgba(13,110,253,0.3);
+}
+
+/* Invalid fields */
+.is-invalid {
+  border-color: #dc3545;
+}
+
+.invalid-feedback {
+  font-size: 13px;
+}
+
+/* Submit button */
+.btn-primary {
+  background-color: #0d6efd;
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  background-color: #0b5ed7;
+}
+
+/* Full width button */
+.w-100 {
+  width: 100%;
+  margin-top: 15px;
+}
