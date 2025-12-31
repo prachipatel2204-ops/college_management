@@ -1,0 +1,22 @@
+{
+  "teachers": [
+    {
+      "id": "1",
+      "name": "Prachi",
+      "phone": "9724067226",
+      "email": "prachi@tag97.com",
+      "address": "Mota Surwada",
+      "gender": "female"
+    }
+  ],
+  "students": [
+    {
+      "id": "1",
+      "name": "Prachi",
+      "phone": "9724067226",
+      "email": "prachi@tag97.com",
+      "address": "Mota Surwada",
+      "gender": "female"
+    }
+  ]
+}

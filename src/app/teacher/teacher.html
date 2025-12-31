@@ -1,0 +1,24 @@
+<div class="container mt-5">
+    <button class="btnbtn-primary" data-bs-toggle="modal" data-bs-target="#studentModal" (click)="editTeacher = null">
+        ADD Teacher
+    </button>
+
+    <app-table [data]="teacher$" (edit)="edit($event)" (remove)="deleteTeacher($event)"></app-table>
+
+    <div class="modal fade" id="studentModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">{{ editTeacher ? 'Edit' : 'Add' }} Teacher</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <app-form [editData]="editTeacher" (added)="addTeacher($event)"
+                        (updated)="updateTeacher($event)"></app-form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<button (click)="gotodashboard()">BACK TO DASHBOARD</button>
